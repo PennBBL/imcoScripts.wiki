@@ -4,12 +4,19 @@
 Inter-model coupling between PNC ALFF and CBF images.
 
 ## Sample selection
-**** subjects were excluded from this project.
+Final sample: 882
 
-Missing ASL (24): ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/aslDNE.csv```
-Missing ALFF (197): ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/alffDNE.csv```
-ASL Exclude (93): ```/data/joy/BBL/studies/pnc/n1601_dataFreeze/neuroimaging/asl/n1601_PcaslQaData_20170403.csv```
-ALFF Exclude (478): ```/data/joy/BBL/studies/pnc/n1601_dataFreeze/neuroimaging/rest/n1601_RestQAData_20170714.csv```
+ALFF-CBF maps: 1404
+
+RDS file: ```/data/jux/BBL/projects/coupling/subjectsLists/n882_alff_cbf_finalSample.rds```
+
+Code: ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/n882_alff_cbf_makeSample.R```
+
+Exclusion criteria
+* Missing ASL (24): ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/aslDNE.csv```
+* Missing ALFF (197): ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/alffDNE.csv```
+* ASL Exclude (93): ```/data/joy/BBL/studies/pnc/n1601_dataFreeze/neuroimaging/asl/n1601_PcaslQaData_20170403.csv```
+* ALFF Exclude (478): ```/data/joy/BBL/studies/pnc/n1601_dataFreeze/neuroimaging/rest/n1601_RestQAData_20170714.csv```
 
 ## Processing
     fls = list()
