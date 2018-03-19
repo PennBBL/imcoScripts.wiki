@@ -28,8 +28,8 @@ Submit wrapper: ```qsub -q qlogin.himem.q -N c10s3i -V -o /data/jux/BBL/projects
 Example imco call: 
 ```    
 fls = list()
-fls[[1]] = cbfNorm
-fls[[2]] = gmdNorm
+fls[[1]] = alffNorm
+fls[[2]] = cbfNorm
 
     imco(files=fls, brainMask=maskImg, subMask=NULL, type="regression", ref=1, fwhm=3, thresh=0.005, radius=3, reverse=FALSE, verbose=TRUE, retimg=FALSE, outDir=outdir)
 ```
@@ -37,9 +37,9 @@ fls[[2]] = gmdNorm
 Example imco call notes:
 * maskImg should also a nifti or path
 * you probably won’t need the subMask argument unless you want to do testing on a subset of voxels in the brain mask 
-* ref=1 means use CBF as the dependent variable in the coupling regressions
+* ref=1 means use ALFF as the dependent variable in the coupling regressions
 * I usually specify the neighborhood using the radius argument which overrides fwhm and thresh
-* reverse=TRUE will give you regressions of both CBF on GMD and GMD on CBF
+* reverse=TRUE will give you regressions of both ALFF on CBF and CBF on ALFF
 * outDir specifies where to write the output images
 
 ## Output
