@@ -6,10 +6,6 @@ Inter-model coupling between PNC ALFF and CBF images.
 ## Sample selection
 Final sample: N = 882
 
-ALFF-CBF maps: N = 1404
-* Size 3: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_size3_20180209/```
-* Size 4: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_size4_20180209/```
-
 RDS file: ```/data/jux/BBL/projects/coupling/subjectsLists/n882_alff_cbf_finalSample.rds```
 
 Code: ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/n882_alff_cbf_makeSample.R```
@@ -43,3 +39,11 @@ Example imco call notes:
 * outDir specifies where to write the output images
 
 ## Output
+
+ALFF-CBF maps: N = 1404
+* Size 3: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_size3_20180209/```
+* Size 4: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_size4_20180209/```
+
+Merged maps
+* Size 3: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_outputMaps/n882_size3_beta1.nii.gz```
+* Size 4: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_outputMaps/n882_size4_beta1.nii.gz```
