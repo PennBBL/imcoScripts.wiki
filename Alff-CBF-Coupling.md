@@ -26,11 +26,13 @@ Wrappers: ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/`
 Submit wrapper: ```qsub -q qlogin.himem.q -N c10s3i -V -o /data/jux/BBL/projects/coupling/logs/c10s3i_output.log -e /data/jux/BBL/projects/coupling/logs/c10s3i_error.log /data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/wrapper_alff-cbf_size3_cohort10.sh```
 
 Example imco call: 
-```    fls = list()
-    fls[[1]] = cbfNorm
-    fls[[2]] = gmdNorm
+```    
+fls = list()
+fls[[1]] = cbfNorm
+fls[[2]] = gmdNorm
 
-    imco(files=fls, brainMask=maskImg, subMask=NULL, type="regression", ref=1, fwhm=3, thresh=0.005, radius=3, reverse=FALSE, verbose=TRUE, retimg=FALSE, outDir=outdir)```
+    imco(files=fls, brainMask=maskImg, subMask=NULL, type="regression", ref=1, fwhm=3, thresh=0.005, radius=3, reverse=FALSE, verbose=TRUE, retimg=FALSE, outDir=outdir)
+```
 
 Example imco call notes:
 * maskImg should also a nifti or path
