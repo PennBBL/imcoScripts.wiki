@@ -4,9 +4,11 @@
 Inter-model coupling between PNC ALFF and CBF images.
 
 ## Sample selection
-Final sample: 882
+Final sample: N = 882
 
-ALFF-CBF maps: 1404
+ALFF-CBF maps: N = 1404
+* Size 3: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_size3_20180209/```
+* Size 4: ```/data/jux/BBL/projects/coupling/alff_cbf/alff_cbf_size4_20180209/```
 
 RDS file: ```/data/jux/BBL/projects/coupling/subjectsLists/n882_alff_cbf_finalSample.rds```
 
@@ -19,17 +21,23 @@ Exclusion criteria
 * ALFF Exclude (478): ```/data/joy/BBL/studies/pnc/n1601_dataFreeze/neuroimaging/rest/n1601_RestQAData_20170714.csv```
 
 ## Processing
-    fls = list()
+Wrappers: ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/```
+
+Submit wrapper: ```qsub -q qlogin.himem.q -N c10s3i -V -o /data/jux/BBL/projects/coupling/logs/c10s3i_output.log -e /data/jux/BBL/projects/coupling/logs/c10s3i_error.log /data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/wrapper_alff-cbf_size3_cohort10.sh```
+
+Example imco call: 
+```    fls = list()
     fls[[1]] = cbfNorm
     fls[[2]] = gmdNorm
 
-    imco(files=fls, brainMask=maskImg, subMask=NULL, type="regression", ref=1, fwhm=3, thresh=0.005, radius=3, reverse=FALSE, verbose=TRUE, retimg=FALSE, outDir=outdir)
+    imco(files=fls, brainMask=maskImg, subMask=NULL, type="regression", ref=1, fwhm=3, thresh=0.005, radius=3, reverse=FALSE, verbose=TRUE, retimg=FALSE, outDir=outdir)```
 
-- maskImg should also a nifti or path
-- you probably won’t need the subMask argument unless you want to do testing on a subset of voxels in the brain mask 
-- ref=1 means use CBF as the dependent variable in the coupling regressions
-- I usually specify the neighborhood using the radius argument which overrides fwhm and thresh
-- reverse=TRUE will give you regressions of both CBF on GMD and GMD on CBF
-- outDir specifies where to write the output images
+Example imco call notes:
+* maskImg should also a nifti or path
+* you probably won’t need the subMask argument unless you want to do testing on a subset of voxels in the brain mask 
+* ref=1 means use CBF as the dependent variable in the coupling regressions
+* I usually specify the neighborhood using the radius argument which overrides fwhm and thresh
+* reverse=TRUE will give you regressions of both CBF on GMD and GMD on CBF
+* outDir specifies where to write the output images
 
 ## Output
