@@ -39,7 +39,7 @@ LH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhRehoCbf`
 
 RH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhRehoCbf`
 
-Power point of glm output: [https://github.com/PennBBL/imcoScripts/blob/master/alffCbf_rehoCbf_effects_20180607%20(1).pdf](Alff-CBF, Reho-CBF Age & Sex effects)
+Power point of glm output: [Age & Sex effects (w. restMotion & cbfMotion)](https://github.com/PennBBL/imcoScripts/blob/master/alffCbf_rehoCbf_effects_20180607%20(1).pdf)
 * example visualization command: ```freeview -f /share/apps/freesurfer/6.0.0/subjects/fsaverage5/surf/lh.pial:overlay=/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf/lh.n831.coupling_coef_alff_cbf.fwhm15.fsaverage5.ageAtScanmean_sex_pcaslRelMeanRMSMotion_restRelMeanRMSMotion.fwhm15.fsaverage5/contrast1/z.mgh```
 
 ### One sample t tests
