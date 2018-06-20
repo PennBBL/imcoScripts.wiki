@@ -1,4 +1,5 @@
 ## Group level analyses
+#### Lauren Beard | 20180620
 
 ### Scripts
 Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designMatrix.R`
