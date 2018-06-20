@@ -48,7 +48,7 @@ fls[[2]] = cbfNorm
 Example imco call notes:
 * maskImg should also be a nifti or path
 * you probably won’t need the subMask argument unless you want to do testing on a subset of voxels in the brain mask 
-* ref=1 means use ALFF [[1]] as the dependent variable in the coupling regressions
+* ref=1 means use the fls[[1]] (alff in this case) as the dependent variable in the coupling regressions
 * I usually specify the neighborhood using the radius argument which overrides fwhm and thresh
 * reverse=TRUE will give you regressions of both ALFF on CBF and CBF on ALFF
 * outDir specifies where to write the output images
