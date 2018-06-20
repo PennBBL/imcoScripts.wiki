@@ -3,6 +3,37 @@
 Note: both volumetric and surface coupling are discussed in this wiki. Volumetric coupling is carried out using Kristin Linn's imco package and results in `nii.gz` output. 
 
 ### Volumetric
+## Processing
+Wrappers: ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/```
+
+Submit wrapper: ```qsub -q qlogin.himem.q -N c10s3i -V -o /data/jux/BBL/projects/coupling/logs/c10s3i_output.log -e /data/jux/BBL/projects/coupling/logs/c10s3i_error.log /data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/wrapper_alff-cbf_size3_cohort10.sh```
+
+Example imco call: 
+```    
+fls = list()
+fls[[1]] = alffNorm
+fls[[2]] = cbfNorm
+
+    imco(files=fls, brainMask=maskImg, subMask=NULL, type="regression", ref=1, fwhm=3, thresh=0.005, radius=3, reverse=FALSE, verbose=TRUE, retimg=FALSE, outDir=outdir)
+```
+
+Example imco call notes:
+* maskImg should also a nifti or path
+* you probably won’t need the subMask argument unless you want to do testing on a subset of voxels in the brain mask 
+* ref=1 means use ALFF as the dependent variable in the coupling regressions
+* I usually specify the neighborhood using the radius argument which overrides fwhm and thresh
+* reverse=TRUE will give you regressions of both ALFF on CBF and CBF on ALFF
+* outDir specifies where to write the output images
+
+## Output
+
+ALFF-CBF maps:
+* Size 3: ```/data/jux/BBL/projects/coupling/couplingMaps/alff_cbf_size3_20180209/```
+* Size 4: ```/data/jux/BBL/projects/coupling/couplingMaps/alff_cbf_size4_20180209/```
+
+GMD-CBF maps (run by Kristin Linn):
+* Size 3: ```/data/jux/BBL/projects/coupling/couplingMaps/gmd_cbf/gmd_cbf_size3```
+* Size 4: ```/data/jux/BBL/projects/coupling/couplingMaps/gmd_cbf/gmd_cbf_size4```
 
 ### Surface
 
