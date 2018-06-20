@@ -1,6 +1,6 @@
 ## Group level analyses | Lauren Beard | 20180620
 
-Note: This wiki is for alff-cbf and reho-cbf glm information. Please refer to this wiki for more general information on running a glm using freesurfer: [https://github.com/PennBBL/tutorials/wiki/FreeSurfer-Vertex-Wise-Group-Level-Analyses](https://github.com/PennBBL/tutorials/wiki/FreeSurfer-Vertex-Wise-Group-Level-Analyses)
+Note: This wiki is for alff-cbf and reho-cbf coupling glm information. Please refer to this wiki for more general information on running a glm using freesurfer: [https://github.com/PennBBL/tutorials/wiki/FreeSurfer-Vertex-Wise-Group-Level-Analyses](https://github.com/PennBBL/tutorials/wiki/FreeSurfer-Vertex-Wise-Group-Level-Analyses)
 
 ### Scripts
 Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designMatrix.R`
