@@ -2,7 +2,7 @@
 
 ### GLM for Age & Sex Effect
 ### Scripts
-GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*Cbf.sh`
+GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*.sh`
 * These scripts require FS version 6.0 in order to generate the z.mgh maps (z maps)
 * These scripts require setting some paths & parameters, as well as the model of interest:
 
@@ -29,8 +29,8 @@ GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*Cbf.sh
 Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designMatrix.R`
 * this R script is called by the GLM analysis script to create the design matrix file required for the freesrufer `mri_glmfit` command
 
-#### Output
-##### Age, Sex, restMotion, and cbfMotion models output:
+### Output
+#### Age, Sex, restMotion, and cbfMotion models output:
 LH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf`
 RH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhAlffCbf`
 
@@ -39,3 +39,10 @@ RH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhRehoCbf`
 
 Power point of glm output: [https://github.com/PennBBL/imcoScripts/blob/master/alffCbf_rehoCbf_effects_20180607%20(1).pdf](Alff-CBF, Reho-CBF Age & Sex effects)
 * example visualization command: ```freeview -f /share/apps/freesurfer/6.0.0/subjects/fsaverage5/surf/lh.pial:overlay=/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf/lh.n831.coupling_coef_alff_cbf.fwhm15.fsaverage5.ageAtScanmean_sex_pcaslRelMeanRMSMotion_restRelMeanRMSMotion.fwhm15.fsaverage5/contrast1/z.mgh```
+
+### One sample t tests
+LH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf_oneSampletTest`
+RH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhAlffCbf_oneSampletTest`
+
+LH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhRehoCbf_oneSampletTest`
+RH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhRehoCbf_oneSampletTest`
