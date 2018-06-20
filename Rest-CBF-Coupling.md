@@ -19,10 +19,8 @@ Cbf: `/data/jux/BBL/projects/coupling/surfaceMaps/cbf`
 
 Surface level coupling is carried out using freesurfer and results in surface (`.mgh`) and text (`.asc`) output. These are organized by hemisphere within each coupling directory. Please refer to this wiki for more information on surface coupling: [https://github.com/PennBBL/tutorials/wiki/Surface-Coupling](https://github.com/PennBBL/tutorials/wiki/Surface-Coupling)
 
-_Code_:
+_Code_: `/data/jux/BBL/projects/coupling/imcoScripts/surfCoupling/R`
 
 _Output_
-
-Alff-Cbf directory: `/data/jux/BBL/projects/coupling/couplingSurfaceMaps/alffCbf/`
-
-Reho-Cbf: `/data/jux/BBL/projects/coupling/couplingSurfaceMaps/rehoCbf/`
+* Alff-Cbf directory: `/data/jux/BBL/projects/coupling/couplingSurfaceMaps/alffCbf/`
+* Reho-Cbf: `/data/jux/BBL/projects/coupling/couplingSurfaceMaps/rehoCbf/`
