@@ -31,9 +31,12 @@ GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*.sh`
 ### Output
 #### Age, Sex, restMotion, and cbfMotion models output:
 LH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf`
+
 RH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhAlffCbf`
 
+
 LH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhRehoCbf`
+
 RH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhRehoCbf`
 
 Power point of glm output: [https://github.com/PennBBL/imcoScripts/blob/master/alffCbf_rehoCbf_effects_20180607%20(1).pdf](Alff-CBF, Reho-CBF Age & Sex effects)
@@ -41,7 +44,10 @@ Power point of glm output: [https://github.com/PennBBL/imcoScripts/blob/master/a
 
 ### One sample t tests
 LH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf_oneSampletTest`
+
 RH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhAlffCbf_oneSampletTest`
 
+
 LH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhRehoCbf_oneSampletTest`
+
 RH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhRehoCbf_oneSampletTest`
