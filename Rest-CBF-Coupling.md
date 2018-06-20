@@ -8,12 +8,14 @@ Note: both volumetric and surface coupling are discussed in this wiki. Volumetri
 
 **Surface projections**
 
-_Code_:
+Surface projections are carried out using freesrufer version 6. Please refer to this wiki for more information on surface projections: [https://github.com/PennBBL/tutorials/wiki/3D-Volume-to-Surface-Projection-(FS)](https://github.com/PennBBL/tutorials/wiki/3D-Volume-to-Surface-Projection-(FS))
+
+_Code_: `/data/jux/BBL/projects/coupling/imcoScripts/surfProjection/*`
 
 _Output_
-Alff: `/data/jux/BBL/projects/coupling/surfaceMaps/alff`
-Reho: `/data/jux/BBL/projects/coupling/surfaceMaps/reho`
-Cbf: `/data/jux/BBL/projects/coupling/surfaceMaps/cbf`
+* Alff: `/data/jux/BBL/projects/coupling/surfaceMaps/alff`
+* Reho: `/data/jux/BBL/projects/coupling/surfaceMaps/reho`
+* Cbf: `/data/jux/BBL/projects/coupling/surfaceMaps/cbf`
 
 **Surface coupling**
 
