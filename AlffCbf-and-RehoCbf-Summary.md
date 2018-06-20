@@ -1,6 +1,9 @@
 ## Group level analyses
 
 ### Scripts
+Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designMatrix.R`
+* this R script is called by the GLM analysis script to create the design matrix file required for the freesrufer `mri_glmfit` command
+
 GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*.sh`
 * These scripts require FS version 6.0 in order to generate the z.mgh maps (z maps)
 * These scripts require setting some paths & parameters, as well as the model of interest:
@@ -24,9 +27,6 @@ GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*.sh`
     
     Example model (only change covariates of interest):
     ```lm='"~ ageAtScan1 + sex + pcaslRelMeanRMSMotion + restRelMeanRMSMotion"'```
-
-Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designMatrix.R`
-* this R script is called by the GLM analysis script to create the design matrix file required for the freesrufer `mri_glmfit` command
 
 ### Output
 #### Age, Sex, restMotion, and cbfMotion models output:
