@@ -1,13 +1,13 @@
-# Coupling volumetric maps
+### Coupling volumetric maps
 
-# Surface projection maps
+### Surface projection maps
 
-# Coupling surface maps
+### Coupling surface maps
 
-# Group level analyses
+### Group level analyses
 
 ## GLM for Age & Sex Effect
-### Scripts
+#### Scripts
 GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*Cbf.sh`
 * Note: these scripts require setting some paths & parameters, as well as the model of interest:
 
@@ -34,7 +34,7 @@ GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*Cbf.sh
 Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designMatrix.R`
 * this R script is called by the GLM analysis script to create the design matrix file required for the freesrufer `mri_glmfit` command
 
-### Output
+#### Output
 LH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf`
 RH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhAlffCbf`
 
