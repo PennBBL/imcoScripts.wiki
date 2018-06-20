@@ -29,7 +29,7 @@ _Output_
 
 **Processing**
 
-Code: running volumetric coupling requires imco dependencies, cohort R scripts, and wrappers. The wrappers submit the
+Code: running volumetric coupling requires imco dependencies, cohort R scripts, and wrappers. The wrappers are used to submit the cohort files to the grid.
 * dependencies: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/dependencies`
 * cohorts: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/cohorts`
 * wrappers: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/wrappers/`
