@@ -1,7 +1,7 @@
-### Group level analyses
+## Group level analyses
 
-## GLM for Age & Sex Effect
-#### Scripts
+### GLM for Age & Sex Effect
+### Scripts
 GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*Cbf.sh`
 * These scripts require FS version 6.0 in order to generate the z.mgh maps (z maps)
 * These scripts require setting some paths & parameters, as well as the model of interest:
