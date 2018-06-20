@@ -5,7 +5,7 @@ Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designM
 * this R script is called by the GLM analysis script to create the design matrix file required for the freesrufer `mri_glmfit` command
 
 GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*.sh`
-* These scripts require FS version 6.0 in order to generate the z.mgh maps (z maps)
+* These scripts require FS version 6.0 in order to generate the z.mgh maps (z maps). It calls the `designMatrix.R` script to run the glm.
 * These scripts require setting some paths & parameters, as well as the model of interest:
 
     Example paths:
