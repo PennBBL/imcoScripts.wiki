@@ -34,7 +34,7 @@ Code: running volumetric coupling requires imco dependencies, cohort R scripts, 
 * cohorts: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/cohorts`
 * wrappers: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/wrappers/`
 
-Submit wrapper: ```qsub -q qlogin.himem.q -N c10s3i -V -o /data/jux/BBL/projects/coupling/logs/c10s3i_output.log -e /data/jux/BBL/projects/coupling/logs/c10s3i_error.log /data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/wrapper_alff-cbf_size3_cohort10.sh```
+Submit wrapper: ```qsub -q qlogin.himem.q -N c10s3i -V /data/jux/BBL/projects/coupling/imcoScripts/restCbf/wrappers//wrapper_alff-cbf_size3_cohort10.sh```
 
 Example imco call: 
 ```    
