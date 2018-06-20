@@ -3,8 +3,13 @@
 Note: both volumetric and surface coupling are discussed in this wiki. Volumetric coupling is carried out using Kristin Linn's imco package and results in `nii.gz` output. 
 
 ### Volumetric
-## Processing
-Wrappers: ```/data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/```
+
+**Processing**
+
+Code: running volumetric coupling requires imco dependencies, cohort R scripts, and wrappers. The wrappers submit the
+* dependencies: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/dependencies`
+* cohorts: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/cohorts`
+* wrappers: `/data/jux/BBL/projects/coupling/imcoScripts/restCbf/wrappers/`
 
 Submit wrapper: ```qsub -q qlogin.himem.q -N c10s3i -V -o /data/jux/BBL/projects/coupling/logs/c10s3i_output.log -e /data/jux/BBL/projects/coupling/logs/c10s3i_error.log /data/jux/BBL/projects/coupling/scripts/alff_cbf_scripts/wrappers/wrapper_alff-cbf_size3_cohort10.sh```
 
@@ -18,9 +23,9 @@ fls[[2]] = cbfNorm
 ```
 
 Example imco call notes:
-* maskImg should also a nifti or path
+* maskImg should also be a nifti or path
 * you probably won’t need the subMask argument unless you want to do testing on a subset of voxels in the brain mask 
-* ref=1 means use ALFF as the dependent variable in the coupling regressions
+* ref=1 means use ALFF [[1]] as the dependent variable in the coupling regressions
 * I usually specify the neighborhood using the radius argument which overrides fwhm and thresh
 * reverse=TRUE will give you regressions of both ALFF on CBF and CBF on ALFF
 * outDir specifies where to write the output images
