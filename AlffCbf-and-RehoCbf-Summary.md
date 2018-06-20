@@ -1,15 +1,10 @@
-### Coupling volumetric maps
-
-### Surface projection maps
-
-### Coupling surface maps
-
 ### Group level analyses
 
 ## GLM for Age & Sex Effect
 #### Scripts
 GLM analysis scripts: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/*Cbf.sh`
-* Note: these scripts require setting some paths & parameters, as well as the model of interest:
+* These scripts require FS version 6.0 in order to generate the z.mgh maps (z maps)
+* These scripts require setting some paths & parameters, as well as the model of interest:
 
     Example paths:
     ```
@@ -35,8 +30,11 @@ Design matrix script: `/data/jux/BBL/projects/coupling/imcoScripts/fsGLM/designM
 * this R script is called by the GLM analysis script to create the design matrix file required for the freesrufer `mri_glmfit` command
 
 #### Output
+##### Age, Sex, restMotion, and cbfMotion models output:
 LH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhAlffCbf`
 RH Alff-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhAlffCbf`
 
 LH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/lhRehoCbf`
 RH Reho-CBF: `/data/jux/BBL/projects/coupling/fsGLM/rhRehoCbf`
+
+Power point of glm output: [https://github.com/PennBBL/imcoScripts/blob/master/alffCbf_rehoCbf_effects_20180607%20(1).pdf](Alff-CBF, Reho-CBF Age & Sex effects)
